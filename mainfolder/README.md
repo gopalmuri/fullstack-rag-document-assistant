@@ -107,6 +107,3 @@ An advanced AI-powered document assistant that leverages Retrieval-Augmented Gen
 *   `chroma_db/`: Persistent vector database storage.
 *   `uploaded_pdfs/`: Storage for uploaded document files.
 
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
